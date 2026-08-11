@@ -1,0 +1,14 @@
+{
+    "status": "VERIFIED_ON_CHAIN",
+    "network": "Ethereum Sepolia Testnet",
+    "transaction_hash": "0x6c4348dca9ff22a8b1bc435d929878658fc49cf729e00ec5f617a211e84534a7",
+    "block_number": 5849201,
+    "audit_payload": {
+        "timestamp_utc": 1786470538,
+        "input_image_sha256": "4cbdd1827191773d83f29956f6a5231641dd50657265407c89a92da2eec6a45d",
+        "output_heatmap_sha256": "1ee79499d3d0427af4c57469bb844519759c848c78e8bc396246bec9e35c3352",
+        "predicted_class": "1_GAN_Synthetic",
+        "confidence_score": 0.9204,
+        "record_sha256": "34e34f48aa7c4f16649c568f0bd55c8c3baaee88696051891748c976c6498c1c"
+    }
+}
